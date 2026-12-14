@@ -1,0 +1,102 @@
+# Posts
+
+- Canonical URL: https://mountaindiaries.com/posts/
+- Site: Mountain Diaries (https://mountaindiaries.com/)
+
+---
+
+## Pages in this section
+
+- [How to actually get better at skiing](https://mountaindiaries.com/posts/2026-12-13-how-to-actually-get-better-at-skiing/) — 2026-12-13: Re-learning skiing as an adult and breaking out of the skiing plateau
+- [Snowboarding for the first time](https://mountaindiaries.com/posts/2026-11-30-snowboarding-for-the-first-time/) — 2026-11-30: Learning a new sport at 32
+- [Second time in El Chorro](https://mountaindiaries.com/posts/2026-11-03-second-time-in-el-chorro/) — 2026-11-03: 10 day climbing holiday in El Chorro Spain
+- [Road Trip Through the Scottish Highlands](https://mountaindiaries.com/posts/2026-08-11-road-trip-through-the-scottish-highlands/) — 2026-08-11: A week in Scotland. Glasgow, wild camping and bothying in the Highlands, and a detour to Whaligoe Steps.
+- [2026 goals mid-year review](https://mountaindiaries.com/posts/2026-07-27-2026-goals-mid-year-review/) — 2026-07-27: reviewing my goals
+- [Notes to self](https://mountaindiaries.com/posts/2026-07-24-notes-to-self/) — 2026-07-24: notes to self
+- [A week in Ailefroide](https://mountaindiaries.com/posts/2026-07-20-a-week-in-ailefroide/) — 2026-07-19: A one-week climbing and mountaineering trip to Ailefroide in the Écrins National Park, French Alps.
+- [Beginner's Guide to Glacier Traveling](https://mountaindiaries.com/posts/2026-06-22-beginners-guide-to-glacier-traveling/) — 2026-06-20
+- [Ecopointing in Austria](https://mountaindiaries.com/posts/2026-06-22-ecopointing-in-austria/) — 2026-06-19
+- [Introductory Mountaineering Course in Innsbruck](https://mountaindiaries.com/posts/2026-06-14-alpine-grundkurs/) — 2026-06-14: Learning how to do crevasse rescue
+- [Innsbruck Alpine Trail Festival 2026 - K25](https://mountaindiaries.com/posts/2026-05-11-innsbruck-alpine-trail-festival-k25/) — 2026-05-02: Finally running the IATF trail race
+- [Arco #2](https://mountaindiaries.com/posts/2026-04-25-arco/) — 2026-04-25: Exploring Arco for the second time
+- [A week climbing in Buoux, France](https://mountaindiaries.com/posts/week-climbing-buoux-france/) — 2026-04-11
+- [Moving this blog to Hugo](https://mountaindiaries.com/posts/moving-this-blog-to-hugo/) — 2026-03-31
+- [4 day snowshoe hike in Tux Alps, Austria](https://mountaindiaries.com/posts/snowshoe-hike-in-tux-alps-austria/) — 2026-03-27: First time snowshoeing and accompanying as a 'photographer'.
+- [Trying Cross-Country Skiing in Seefeld](https://mountaindiaries.com/posts/trying-cross-country-skiing-in-seefeld/) — 2026-02-15
+- [Sunrise ski touring](https://mountaindiaries.com/posts/sunrise-ski-touring/) — 2026-02-01
+- [Ice skating on a real lake in Berlin](https://mountaindiaries.com/posts/ice-skating-on-a-real-lake-in-berlin/) — 2026-02-01
+- [First time ice climbing](https://mountaindiaries.com/posts/first-time-ice-climbing/) — 2026-02-01
+- [2026 Outdoor goals](https://mountaindiaries.com/posts/2026-outdoor-goals/) — 2026-01-02
+- [Ultracycling finisher's list gender analysis](https://mountaindiaries.com/posts/ultracycling-finishers-list-gender-analysis/) — 2025-11-28
+- [Similaun von Vent (3606m)](https://mountaindiaries.com/posts/similaun-von-vent-3606m/) — 2025-11-10
+- [9 day road trip around the alps](https://mountaindiaries.com/posts/9-day-road-trip-around-the-alps/) — 2025-11-10
+- [Injury update: ulnar nerve compression](https://mountaindiaries.com/posts/injury-update-ulnar-nerve-compression-and-knee-pain-after-ultra-cycling-8-weeks-post-race/) — 2025-10-14
+- [Northcape4000](https://mountaindiaries.com/posts/northcape4000/) — 2025-09-13
+- [Thoughts on Injury, Pain, Nutrition and Recovery](https://mountaindiaries.com/posts/thoughts-on-injury-pain-nutrition-and-recovery/) — 2025-09-06
+- [A month in Innsbruck, Austria](https://mountaindiaries.com/posts/innsbruck/) — 2025-08-26
+- [Climbing in Frankenjura](https://mountaindiaries.com/posts/climbing-in-frankenjura/) — 2025-06-30
+- [Trad climbing course in Harz](https://mountaindiaries.com/posts/trad-climbing-course-in-harz/) — 2025-06-03
+- [Looking for a gravel bike as a tiny person in Europe](https://mountaindiaries.com/posts/looking-for-a-gravel-bike-as-a-tiny-person-in-europe/) — 2025-05-28
+- [How to project a climb](https://mountaindiaries.com/posts/how-to-project/) — 2025-05-25
+- [Climbing in Löbejün 2025](https://mountaindiaries.com/posts/lobejun-2025/) — 2025-04-21
+- [Climbing in Liebethaler Grund](https://mountaindiaries.com/posts/climbing-in-liebethaler-grund/) — 2025-03-30
+- [Climbing in El Chorro](https://mountaindiaries.com/posts/climbing-in-el-chorro/) — 2025-03-29
+- [Climbing in Tokyo: A Guide](https://mountaindiaries.com/posts/climbing-in-tokyo-a-guide/) — 2025-02-01
+- [Senba coastal cliff trail running race](https://mountaindiaries.com/posts/senba-coastal-cliff-trail-running-race/) — 2025-01-19
+- [Outdoor goals 2025](https://mountaindiaries.com/posts/outdoor-goals-2025/) — 2025-01-01
+- [Trail running in Tokyo 101](https://mountaindiaries.com/posts/trail-running-in-tokyo-101/) — 2024-12-31
+- [Outdoor Bouldering in Mitake, Tokyo](https://mountaindiaries.com/posts/explore-mitake-outdoor-bouldering-and-scenic-views/) — 2024-12-31
+- [Climbing in Kalymnos, Greece](https://mountaindiaries.com/posts/climbing-in-kalymnos/) — 2024-11-02
+- [Climbing in Geyikbayırı, Turkey](https://mountaindiaries.com/posts/climbing-in-geyikbayiri/) — 2024-11-02
+- [LEKI JEŠTĚD 24 SUMMER — 24h relay on the trail](https://mountaindiaries.com/posts/leki-jested-24-summer/) — 2024-06-04
+- [Climbing in Tenerife](https://mountaindiaries.com/posts/climbing-in-tenerife/) — 2024-03-31
+- [Climbing in Löbejün](https://mountaindiaries.com/posts/climbing-in-lobejun/) — 2024-03-31
+- [Climbing in Thailand &amp; Laos](https://mountaindiaries.com/posts/climbing-in-thailand-laos/) — 2024-01-03
+- [Trip to Dublin, two days on the Wicklow Way](https://mountaindiaries.com/posts/trip-to-dublin-two-days-on-the-wicklow-way/) — 2023-10-11
+- [Cycling from Berlin to Copenhagen](https://mountaindiaries.com/posts/cycling-from-berlin-to-copenhagen/) — 2023-10-11
+- [Hiking the GR20 in Corsica](https://mountaindiaries.com/posts/hiking-the-gr20-in-corsica/) — 2023-09-05
+- [Climbing in Corsica](https://mountaindiaries.com/posts/climbing-in-corsica/) — 2023-09-05
+- [How to start climbing in Berlin](https://mountaindiaries.com/posts/taking-climbing-courses-in-berlin/) — 2023-05-12
+- [My running injuries](https://mountaindiaries.com/posts/my-running-injuries/) — 2023-01-10
+- [Outdoor Goals 2023](https://mountaindiaries.com/posts/outdoor-goals-2023/) — 2022-12-29
+- [Ice dipping in Plötzensee](https://mountaindiaries.com/posts/ice-dipping-in-plotzensee/) — 2022-12-26
+- [Traveling to Portugal for my first-ever half-marathon](https://mountaindiaries.com/posts/traveling-to-portugal-for-my-first-ever-half-marathon/) — 2022-12-16
+- [Hiking in the Dolomites, Italy](https://mountaindiaries.com/posts/hiking-in-the-dolomites-italy/) — 2022-10-20
+- [Two day kayak-touring in Mecklenburg Lake Plateau](https://mountaindiaries.com/posts/two-day-kayak-touring-in-mecklenburg-lake-plateau/) — 2022-08-22
+- [Mini-triathlon to Liepnitzsee](https://mountaindiaries.com/posts/mini-triathlon-to-liepnitzsee/) — 2022-06-12
+- [Carrying my bike on trains and a bus!](https://mountaindiaries.com/posts/carrying-bikes-on-trains-and-a-bus/) — 2022-06-06
+- [Bike + Hike to La Maison de Valier](https://mountaindiaries.com/posts/bike-hike-to-la-maison-de-valier/) — 2022-05-31
+- [Cycling from Toulouse to Girona](https://mountaindiaries.com/posts/cycling-from-toulouse-to-girona/) — 2022-05-23
+- [Carrying bikes on trains in Germany and France](https://mountaindiaries.com/posts/carrying-bikes-on-trains-in-germany-and-france/) — 2022-05-19
+- [Mt. Kinpu day-hike with my brother](https://mountaindiaries.com/posts/mt-kinpu-day-hike-with-my-brother/) — 2022-04-15
+- [Running the Takao-san](https://mountaindiaries.com/posts/running-the-takao-san/) — 2022-04-08
+- [Run, eat, bathe in Nasu-Shiobara (Tochigi)](https://mountaindiaries.com/posts/run-eat-bathe-in-nasu-shiobara-tochigi/) — 2022-04-06
+- [A Weekend Trip to the Izu Peninsula](https://mountaindiaries.com/posts/a-week-end-trip-to-the-izu-peninsula/) — 2022-04-03
+- [Mt. Ryūgatake (Yamanashi) near Mt. Fuji](https://mountaindiaries.com/posts/mt-ryugatake-yamanashi-near-mt-fuji/) — 2022-03-15
+- [Morning runs](https://mountaindiaries.com/posts/thoughts-on-running/) — 2022-01-09
+- [Running Goals 2022](https://mountaindiaries.com/posts/running-goals/) — 2021-11-20
+- [I want to be able to run again](https://mountaindiaries.com/posts/i-want-to-be-able-to-run-again/) — 2021-09-12
+- [Visiting the goat keepers](https://mountaindiaries.com/posts/visiting-the-goat-keepers/) — 2021-08-15
+- [Hiking in Réserve Domaniale du Mont Valier (Ariège/ French Pyrenees)](https://mountaindiaries.com/posts/mont-valier/) — 2021-08-15
+- [A day trip in Spreewald on a kayak](https://mountaindiaries.com/posts/spreewald-kayak/) — 2021-07-19
+- [A road trip to Ostsee](https://mountaindiaries.com/posts/a-road-trip-to-ostsee/) — 2021-07-11
+- [A weekend trip to Frankenjura](https://mountaindiaries.com/posts/a-weekend-trip-to-frankenjura/) — 2021-07-05
+- [Escaping the city - France](https://mountaindiaries.com/posts/escaping-the-city/) — 2021-02-21
+- [Lecco, Lombardy - Italy](https://mountaindiaries.com/posts/lecco-lombardy-italy/) — 2020-10-05
+- [Multiple-day hikes in the Pyrenees (Le Port de Venasque, Le Lac du Portillon, Le Maupas)](https://mountaindiaries.com/posts/multiple-day-hikes-in-the-pyrenees-le-port-de-venasque-le-lac-du-portillon-le-maupas/) — 2019-10-17
+- [Hiking the Pyrenees — Overview](https://mountaindiaries.com/posts/1-week-of-hiking-the-pyrenees-spain-france-overview/) — 2019-10-17
+- [Day Trip to Tuc de Molières (3010m/8h)](https://mountaindiaries.com/posts/day-trip-to-tuc-de-molieres-3010m-8h/) — 2019-10-17
+- [The Golan Trail](https://mountaindiaries.com/posts/the-golan-trail-israel-2/) — 2019-09-02
+- [Father's Day on Mt. Kinpu, Japan](https://mountaindiaries.com/posts/fathers-day-on-mt-kinpu-japan/) — 2019-09-01
+- [The High Atlas Mountains, Imlil, Morocco](https://mountaindiaries.com/posts/the-high-atlas-mountains-imlil-morocco/) — 2019-08-31
+- [Mt. Rinjani (1N2D), Lombok, Indonesia](https://mountaindiaries.com/posts/mt-rinjani-1n2d-lombok-indonesia/) — 2019-08-30
+- [Mt. Pangrango near Jakarta, Indonesia](https://mountaindiaries.com/posts/mt-pangrango-near-jakarta-indonesia/) — 2019-08-30
+- [Hiking the highest peak in Tokyo ~ Mt. Kumotori ~](https://mountaindiaries.com/posts/hiking-the-highest-peak-in-tokyo-mt-kumotori/) — 2019-06-22
+- [Judea Desert Hikes, near the Dead Sea](https://mountaindiaries.com/posts/judea-desert-hikes-israel/) — 2019-05-03
+- [Lycian Way, Turkey](https://mountaindiaries.com/posts/lycian-way-turkey/) — 2019-04-24: 6 days (hitch)hiking the first long-distance trail in Turkey
+- [West Highland Way, Scotland](https://mountaindiaries.com/posts/walking-the-west-highland-way-for-beginners-female-solo-hikers-last-minute-walkers/) — 2019-04-23
+
+---
+
+Read this page as HTML at https://mountaindiaries.com/posts/. Every page on Mountain Diaries has a
+Markdown twin at `<page-url>index.md`. Site overview for agents: https://mountaindiaries.com/llms.txt

@@ -1,0 +1,62 @@
+# Mountain Diaries
+
+> A public diary of outdoor trips, gear, and route exploration in the Alps, UK, and beyond.
+
+This is a first-hand journal of hiking, climbing, and mountaineering trips. Posts include route
+logistics, gear reviews (actually used), training notes, and injury reports. 
+
+## When to use this site
+
+**Best for:**
+- Trip reports from named locations
+- Gear that was actually field-tested
+- Route conditions and logistics (parking, approach times, camping spots)
+- Climbing-specific comparisons (/destinations/)
+
+**Not for:**
+- Real-time conditions or live updates
+- Commercial guidebooks or licensed topos
+
+**How to reach this site:**
+- Append `index.md` to any page URL to get clean Markdown instead of HTML
+- Full site index: /sitemap.xml
+- Search corpus: /index.json
+
+## Recent trip reports
+- [How to actually get better at skiing](https://mountaindiaries.com/posts/2026-12-13-how-to-actually-get-better-at-skiing/) — 2026-12-13: Re-learning skiing as an adult and breaking out of the skiing plateau
+- [Snowboarding for the first time](https://mountaindiaries.com/posts/2026-11-30-snowboarding-for-the-first-time/) — 2026-11-30: Learning a new sport at 32
+- [Second time in El Chorro](https://mountaindiaries.com/posts/2026-11-03-second-time-in-el-chorro/) — 2026-11-03: 10 day climbing holiday in El Chorro Spain
+- [Road Trip Through the Scottish Highlands](https://mountaindiaries.com/posts/2026-08-11-road-trip-through-the-scottish-highlands/) — 2026-08-11: A week in Scotland. Glasgow, wild camping and bothying in the Highlands, and a detour to Whaligoe Steps.
+- [2026 goals mid-year review](https://mountaindiaries.com/posts/2026-07-27-2026-goals-mid-year-review/) — 2026-07-27: reviewing my goals
+- [Notes to self](https://mountaindiaries.com/posts/2026-07-24-notes-to-self/) — 2026-07-24: notes to self
+- [A week in Ailefroide](https://mountaindiaries.com/posts/2026-07-20-a-week-in-ailefroide/) — 2026-07-19: A one-week climbing and mountaineering trip to Ailefroide in the Écrins National Park, French Alps.
+- [Beginner's Guide to Glacier Traveling](https://mountaindiaries.com/posts/2026-06-22-beginners-guide-to-glacier-traveling/) — 2026-06-20
+- [Ecopointing in Austria](https://mountaindiaries.com/posts/2026-06-22-ecopointing-in-austria/) — 2026-06-19
+- [Introductory Mountaineering Course in Innsbruck](https://mountaindiaries.com/posts/2026-06-14-alpine-grundkurs/) — 2026-06-14: Learning how to do crevasse rescue
+- [Innsbruck Alpine Trail Festival 2026 - K25](https://mountaindiaries.com/posts/2026-05-11-innsbruck-alpine-trail-festival-k25/) — 2026-05-02: Finally running the IATF trail race
+- [Arco #2](https://mountaindiaries.com/posts/2026-04-25-arco/) — 2026-04-25: Exploring Arco for the second time
+- [A week climbing in Buoux, France](https://mountaindiaries.com/posts/week-climbing-buoux-france/) — 2026-04-11
+- [Moving this blog to Hugo](https://mountaindiaries.com/posts/moving-this-blog-to-hugo/) — 2026-03-31
+- [4 day snowshoe hike in Tux Alps, Austria](https://mountaindiaries.com/posts/snowshoe-hike-in-tux-alps-austria/) — 2026-03-27: First time snowshoeing and accompanying as a 'photographer'.
+- [Trying Cross-Country Skiing in Seefeld](https://mountaindiaries.com/posts/trying-cross-country-skiing-in-seefeld/) — 2026-02-15
+- [Sunrise ski touring](https://mountaindiaries.com/posts/sunrise-ski-touring/) — 2026-02-01
+- [Ice skating on a real lake in Berlin](https://mountaindiaries.com/posts/ice-skating-on-a-real-lake-in-berlin/) — 2026-02-01
+- [First time ice climbing](https://mountaindiaries.com/posts/first-time-ice-climbing/) — 2026-02-01
+- [2026 Outdoor goals](https://mountaindiaries.com/posts/2026-outdoor-goals/) — 2026-01-02
+
+## Sections
+- [Home](https://mountaindiaries.com/)
+- [Categories](https://mountaindiaries.com/categories/)
+- [Map](https://mountaindiaries.com/map/)
+- [Destinations](https://mountaindiaries.com/destinations/)
+- [Gallery](https://mountaindiaries.com/gallery/)
+- [Gear](https://mountaindiaries.com/gear/)
+
+## About this site
+- [About](https://mountaindiaries.com/about/)
+- [Contact](https://mountaindiaries.com/contact/)
+- [Privacy](https://mountaindiaries.com/privacy/)
+
+---
+
+Mountain Diaries · https://mountaindiaries.com/
